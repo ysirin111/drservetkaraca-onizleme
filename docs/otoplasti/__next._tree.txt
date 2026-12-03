@@ -1,11 +1,11 @@
-:HL["/drservetkaraca-onizleme/_next/static/chunks/1j71qc_jdh9h5.css","style"]
+:HL["/drservetkaraca-onizleme/_next/static/chunks/20attkmwotpqn.css","style"]
 :HL["/drservetkaraca-onizleme/_next/static/media/45270dfc0198bdfe-s.p.19oil7h5s5h0o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/drservetkaraca-onizleme/_next/static/media/63422f770a947d45-s.p.0b-mzikr8-ae0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/drservetkaraca-onizleme/_next/static/media/9e6813202f725814-s.p.2qijkc4_gtkq0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/drservetkaraca-onizleme/_next/static/media/dad50b2e8d7e9c75-s.p.3cfrvtb1-9rib.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/drservetkaraca-onizleme/_next/static/chunks/3n9h4qyv-34qg.css","style"]
-:HL["/drservetkaraca-onizleme/images/bant/otoplasti.webp","image",{"fetchPriority":"high"}]
+:HL["/drservetkaraca-onizleme/images/bant/otoplasti.webp","image",{"imageSrcSet":"/drservetkaraca-onizleme/images/bant/otoplasti-900.webp 900w, /drservetkaraca-onizleme/images/bant/otoplasti-1600.webp 1600w, /drservetkaraca-onizleme/images/bant/otoplasti.webp 3344w","imageSizes":"100vw"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"otoplasti","s":["blog","hakkimda","iletisim"]},"h":65632,"c":"$Q3"}]]
-1:[["children",{"s":"(mevcut)","h":131184,"c":"$Q2"}]]
-0:{"b":"EklC2fUvYGwP30YuBT1G8","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+2:[["children",{"s":{"n":"slug","t":"d","k":"otoplasti","s":["blog","bulunamadi","hakkimda","iletisim"]},"h":65600,"c":"$Q3"}]]
+1:[["children",{"s":"(mevcut)","h":131120,"c":"$Q2"}]]
+0:{"b":"IP2WEh7ibg5qMbLqOcINV","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

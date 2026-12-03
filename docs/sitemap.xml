@@ -5,6 +5,14 @@
 <priority>1</priority>
 </url>
 <url>
+<loc>https://drservetkaraca.com/hakkimda/</loc>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://drservetkaraca.com/iletisim/</loc>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://drservetkaraca.com/ani-isitme-kaybi/</loc>
 <priority>0.6</priority>
 </url>
