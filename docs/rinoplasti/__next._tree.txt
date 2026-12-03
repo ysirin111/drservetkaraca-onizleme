@@ -1,4 +1,4 @@
-:HL["/drservetkaraca-onizleme/_next/static/chunks/06t2eql_fnvq3.css","style"]
+:HL["/drservetkaraca-onizleme/_next/static/chunks/2bnx_re43l-ma.css","style"]
 :HL["/drservetkaraca-onizleme/_next/static/media/45270dfc0198bdfe-s.p.19oil7h5s5h0o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/drservetkaraca-onizleme/_next/static/media/63422f770a947d45-s.p.0b-mzikr8-ae0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/drservetkaraca-onizleme/_next/static/media/9e6813202f725814-s.p.2qijkc4_gtkq0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"rinoplasti","s":["blog","bulunamadi","hakkimda","iletisim"]},"h":65600,"c":"$Q3"}]]
 1:[["children",{"s":"(mevcut)","h":131120,"c":"$Q2"}]]
-0:{"b":"eBbg2iku_reUKf9RIDs6G","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"3hcRyPMh38I7zDS_LoMB2","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
